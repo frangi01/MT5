@@ -1,0 +1,6 @@
+# File generati da compilazione MetaEditor: non servono nel sorgente.
+compile.log
+*.ex5
+
+# Configurazioni locali dell'editor e diagnostiche temporanee.
+.vscode/
